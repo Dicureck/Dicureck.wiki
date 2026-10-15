@@ -8,7 +8,7 @@
 
 **DATABASE ENGINEERING**
 
-- [SQL Performance](https://github.com/Dicureck/Dicureck/blob/main/knowledge-base/sql-performance.md)
+- [[SQL Performance]]
 - [SQL Server → Oracle](https://github.com/Dicureck/Dicureck/blob/main/knowledge-base/database-migration.md)
 - [Data Quality & Testing](https://github.com/Dicureck/Dicureck/blob/main/knowledge-base/data-quality.md)
 
